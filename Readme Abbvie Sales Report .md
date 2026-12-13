@@ -94,5 +94,9 @@ A price change slider (%) that recalculates simulated revenue and profit per pro
 - About 69% of sales ($10.48M) sit under a "Shared" rep, so individual rep rankings should be read with that in mind.
 - Price change is 0% for every product, which means price is fixed per product in this data, so price elasticity can't be measured.
 
+- **Galaxy schema**
+
+- <img width="1788" height="795" alt="image" src="https://github.com/user-attachments/assets/8570d380-4065-4a27-ae2e-4b879e24eec3" />
+
 ## Tools
 Power BI, DAX , Excel 
